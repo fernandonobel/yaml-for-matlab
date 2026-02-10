@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/sphinx-gray?logo=sphinx" alt="MATLAB version">
-  <img src="https://img.shields.io/readthedocs/yaml-matlab" alt="Documentation build status">
+  <img src="https://img.shields.io/readthedocs/yaml-for-matlab" alt="Documentation build status">
   <img src="https://img.shields.io/badge/matlab-R2019b%2B-green" alt="MATLAB version">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
